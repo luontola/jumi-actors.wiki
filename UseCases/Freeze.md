@@ -23,9 +23,9 @@ There are asynchronous tests which wait for an event to arrive. When writing the
 ## Step 1
 
 - [Commit](https://github.com/orfjackal/jumi/commit/f939df50c75f5a9e4f55803d66dae91569e43983)
-- [[step1-stderr_bg-thread-exception.txt|UseCases/Freeze/step1-stderr_bg-thread-exception.txt]]
-- [[step1-thread-dump.txt|UseCases/Freeze/step1-thread-dump.txt]]
-- [[step1-thread-dump_unrelated-threads.txt|UseCases/Freeze/step1-thread-dump_unrelated-threads.txt]]
+- [[step1-stderr_bg-thread-exception.txt|/UseCases/Freeze/step1-stderr_bg-thread-exception.txt]]
+- [[step1-thread-dump.txt|/UseCases/Freeze/step1-thread-dump.txt]]
+- [[step1-thread-dump_unrelated-threads.txt|/UseCases/Freeze/step1-thread-dump_unrelated-threads.txt]]
 
 ### Wrote a failing test
 
@@ -68,7 +68,7 @@ There are asynchronous tests which wait for an event to arrive. When writing the
 
 ### Run tests: the test freezes, the following stack trace is printed to stderr from a background thread
 
-[[Console output|UseCases/Freeze/step1-stderr_bg-thread-exception.txt]]
+[[Console output|/UseCases/Freeze/step1-stderr_bg-thread-exception.txt]]
 
 ```
 23.2.2011 23:25:19 net.orfjackal.dimdwarf.net.NetworkActor start
@@ -235,7 +235,7 @@ Caused by: scala.MatchError: LogoutSuccess()
 	... 72 more
 ```
 
-[[Thread dump during freeze|UseCases/Freeze/step1-thread-dump.txt]] (excluding [[unrelated threads|UseCases/Freeze/step1-thread-dump_unrelated-threads.txt]])
+[[Thread dump during freeze|/UseCases/Freeze/step1-thread-dump.txt]] (excluding [[unrelated threads|/UseCases/Freeze/step1-thread-dump_unrelated-threads.txt]])
 
 ```
 
@@ -369,7 +369,7 @@ Heap
 ## Step 2
 
 - [Commit](https://github.com/orfjackal/jumi/commit/294f64e4ec9342454d6b5d95bc9cca93f35803fb)
-- [[step2-stderr_bg-thread-exception.txt|UseCases/Freeze/step2-stderr_bg-thread-exception.txt]]
+- [[step2-stderr_bg-thread-exception.txt|/UseCases/Freeze/step2-stderr_bg-thread-exception.txt]]
 
 ### Changed code to fix the exception in the background thread
 
@@ -388,7 +388,7 @@ Heap
 
 ### Run tests: the test freezes, a different stack trace is printed
 
-[[Console output|UseCases/Freeze/step2-stderr_bg-thread-exception.txt]]
+[[Console output|/UseCases/Freeze/step2-stderr_bg-thread-exception.txt]]
 
 ```
 23.2.2011 23:39:28 net.orfjackal.dimdwarf.net.NetworkActor start

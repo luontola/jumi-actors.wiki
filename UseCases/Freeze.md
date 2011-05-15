@@ -420,4 +420,32 @@ java.lang.IllegalStateException: Don't know how to handle message of type 'scala
 
 ## Step 3
 
+- [Commit](https://github.com/orfjackal/jumi/commit/8a220746c2bf3f3d208af4ed0379db171f01bd65)
+- [[step3-thread-dump.txt|/UseCases/Freeze/step3-thread-dump.txt]]
+
+TODO
+
+
+## Step 4
+
+- [Commit](https://github.com/orfjackal/jumi/commit/e6df01b2c7eebd8d280db7e9301a1eabf908b2be)
+- [[step4-stderr_bg-thread-exception.txt|/UseCases/Freeze/step4-stderr_bg-thread-exception.txt]]
+- [[step4-thread-dump.txt|/UseCases/Freeze/step4-thread-dump.txt]]
+
+TODO
+
+
+## Step 5
+
+- [Commit](https://github.com/orfjackal/jumi/commit/14e6353434efacce8754c2cc807558af86f7b609)
+- [[step5-exception.txt|/UseCases/Freeze/step5-exception.txt]]
+
+TODO
+
+
+## Step 6
+
+- [Commit](https://github.com/orfjackal/jumi/commit/e6bd06807498d3fc02010eca6deae8b3000246cb)
+- [[step6-stdout_ClientConnectionTest.login_and_logout_successfully.txt|/UseCases/Freeze/step6-stdout_ClientConnectionTest.login_and_logout_successfully.txt]]
+
 TODO

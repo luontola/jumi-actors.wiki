@@ -1,3 +1,3 @@
-The following use cases are be used as a basis for the interaction design:
+The following use cases are used as a basis for the system's interaction design:
 
-* [[Freeze]]
+* [[Freeze]] - test suite with asynchronous tests that deadlock

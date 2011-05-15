@@ -1,0 +1,134 @@
+﻿2011-02-23 23:28:27
+Full thread dump Java HotSpot(TM) 64-Bit Server VM (17.1-b03 mixed mode):
+
+"Monitor Ctrl-Break" daemon prio=6 tid=0x000000003bd7d000 nid=0x19f8 runnable [0x000000003c6ef000]
+   java.lang.Thread.State: RUNNABLE
+	at java.net.SocketInputStream.socketRead0(Native Method)
+	at java.net.SocketInputStream.read(SocketInputStream.java:129)
+	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:264)
+	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:306)
+	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:158)
+	- locked <0x000000002d9e0cd0> (a java.io.InputStreamReader)
+	at java.io.InputStreamReader.read(InputStreamReader.java:167)
+	at java.io.BufferedReader.fill(BufferedReader.java:136)
+	at java.io.BufferedReader.readLine(BufferedReader.java:299)
+	- locked <0x000000002d9e0cd0> (a java.io.InputStreamReader)
+	at java.io.BufferedReader.readLine(BufferedReader.java:362)
+	at com.intellij.rt.execution.application.AppMain$1.run(AppMain.java:77)
+	at java.lang.Thread.run(Thread.java:662)
+
+"Low Memory Detector" daemon prio=6 tid=0x000000003bd12000 nid=0xb98 runnable [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"CompilerThread1" daemon prio=10 tid=0x000000003bd01800 nid=0xfec waiting on condition [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"CompilerThread0" daemon prio=10 tid=0x000000003bcd8000 nid=0x12a8 waiting on condition [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Attach Listener" daemon prio=10 tid=0x000000003bcba000 nid=0x12fc runnable [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Signal Dispatcher" daemon prio=10 tid=0x000000003bcb5000 nid=0x1b08 waiting on condition [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Finalizer" daemon prio=8 tid=0x000000000070b000 nid=0x1b28 in Object.wait() [0x000000003bc5f000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait(Native Method)
+	- waiting on <0x000000002e05da70> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:118)
+	- locked <0x000000002e05da70> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:134)
+	at java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:159)
+
+"Reference Handler" daemon prio=10 tid=0x000000000070a000 nid=0x2c4 in Object.wait() [0x000000003bb5f000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait(Native Method)
+	- waiting on <0x000000002e05d9e8> (a java.lang.ref.Reference$Lock)
+	at java.lang.Object.wait(Object.java:485)
+	at java.lang.ref.Reference$ReferenceHandler.run(Reference.java:116)
+	- locked <0x000000002e05d9e8> (a java.lang.ref.Reference$Lock)
+
+"main" prio=6 tid=0x00000000007ae800 nid=0xbc8 waiting on condition [0x000000000279c000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(Native Method)
+	at net.orfjackal.dimdwarf.net.NetworkSpec.<init>(NetworkSpec.scala:16)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:39)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:27)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:513)
+	at net.orfjackal.specsy.core.SpecClassRunner$$anonfun$run$1$$anonfun$apply$1.apply$mcV$sp(SpecClassRunner.scala:14)
+	at net.orfjackal.specsy.core.Context.net$orfjackal$specsy$core$Context$$executeSafely(Context.scala:65)
+	at net.orfjackal.specsy.core.Context.execute(Context.scala:57)
+	at net.orfjackal.specsy.core.Context.processSpec(Context.scala:46)
+	at net.orfjackal.specsy.core.Context.bootstrap(Context.scala:22)
+	at net.orfjackal.specsy.core.SpecClassRunner$$anonfun$run$1.apply(SpecClassRunner.scala:11)
+	at net.orfjackal.specsy.core.SpecClassRunner$$anonfun$run$1.apply(SpecClassRunner.scala:9)
+	at net.orfjackal.specsy.core.SpecRun.executeSafely(SpecRun.scala:23)
+	at net.orfjackal.specsy.core.SpecRun.executePath(SpecRun.scala:17)
+	at net.orfjackal.specsy.core.SpecRun.run(SpecRun.scala:9)
+	at net.orfjackal.specsy.core.SpecClassRunner.runSpec(SpecClassRunner.scala:24)
+	at net.orfjackal.specsy.core.SpecClassRunner.run(SpecClassRunner.scala:9)
+	at net.orfjackal.specsy.runner.SuiteRunner.await(SuiteRunner.scala:15)
+	at net.orfjackal.specsy.junit.SpecsyJUnitRunner.runSpecs(SpecsyJUnitRunner.scala:28)
+	at net.orfjackal.specsy.junit.SpecsyJUnitRunner.results(SpecsyJUnitRunner.scala:10)
+	- locked <0x000000002e073738> (a net.orfjackal.specsy.Specsy)
+	at net.orfjackal.specsy.junit.SpecsyJUnitRunner.net$orfjackal$specsy$junit$SpecsyJUnitRunner$$converter(SpecsyJUnitRunner.scala:11)
+	- locked <0x000000002e073738> (a net.orfjackal.specsy.Specsy)
+	at net.orfjackal.specsy.junit.SpecsyJUnitRunner.getDescription(SpecsyJUnitRunner.scala:65)
+	at org.junit.runners.Suite.describeChild(Suite.java:123)
+	at org.junit.runners.Suite.describeChild(Suite.java:24)
+	at org.junit.runners.ParentRunner$4.compare(ParentRunner.java:305)
+	at java.util.Arrays.mergeSort(Arrays.java:1270)
+	at java.util.Arrays.sort(Arrays.java:1210)
+	at java.util.Collections.sort(Collections.java:159)
+	at org.junit.runners.ParentRunner.getFilteredChildren(ParentRunner.java:285)
+	at org.junit.runners.ParentRunner.getDescription(ParentRunner.java:225)
+	at org.junit.runners.Suite.describeChild(Suite.java:123)
+	at org.junit.runners.Suite.describeChild(Suite.java:24)
+	at org.junit.runners.ParentRunner$4.compare(ParentRunner.java:305)
+	at java.util.Arrays.mergeSort(Arrays.java:1270)
+	at java.util.Arrays.mergeSort(Arrays.java:1281)
+	at java.util.Arrays.mergeSort(Arrays.java:1282)
+	at java.util.Arrays.mergeSort(Arrays.java:1282)
+	at java.util.Arrays.sort(Arrays.java:1210)
+	at java.util.Collections.sort(Collections.java:159)
+	at org.junit.runners.ParentRunner.getFilteredChildren(ParentRunner.java:285)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:39)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:25)
+	at java.lang.reflect.Method.invoke(Method.java:597)
+	at com.intellij.junit4.IdeaSuite.getDescription(IdeaSuite.java:46)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:65)
+	at com.intellij.rt.execution.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:192)
+	at com.intellij.rt.execution.junit.JUnitStarter.main(JUnitStarter.java:64)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:39)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:25)
+	at java.lang.reflect.Method.invoke(Method.java:597)
+	at com.intellij.rt.execution.application.AppMain.main(AppMain.java:115)
+
+"VM Thread" prio=10 tid=0x0000000000705000 nid=0x74 runnable 
+
+"GC task thread#0 (ParallelGC)" prio=6 tid=0x000000000065a000 nid=0xb80 runnable 
+
+"GC task thread#1 (ParallelGC)" prio=6 tid=0x000000000065b800 nid=0x9ac runnable 
+
+"GC task thread#2 (ParallelGC)" prio=6 tid=0x000000000065d800 nid=0x1040 runnable 
+
+"GC task thread#3 (ParallelGC)" prio=6 tid=0x000000000065f800 nid=0x1a6c runnable 
+
+"VM Periodic Task Thread" prio=10 tid=0x000000003bcd9000 nid=0x54c waiting on condition 
+
+JNI global references: 1440
+
+Heap
+ PSYoungGen      total 51840K, used 48623K [0x000000002ad60000, 0x000000002e360000, 0x000000003ad60000)
+  eden space 48960K, 94% used [0x000000002ad60000,0x000000002da5da10,0x000000002dd30000)
+  from space 2880K, 88% used [0x000000002e030000,0x000000002e2ae2c8,0x000000002e300000)
+  to   space 3072K, 0% used [0x000000002dd30000,0x000000002dd30000,0x000000002e030000)
+ PSOldGen        total 32768K, used 964K [0x000000000ad60000, 0x000000000cd60000, 0x000000002ad60000)
+  object space 32768K, 2% used [0x000000000ad60000,0x000000000ae510c0,0x000000000cd60000)
+ PSPermGen       total 21440K, used 21360K [0x0000000005960000, 0x0000000006e50000, 0x000000000ad60000)
+  object space 21440K, 99% used [0x0000000005960000,0x0000000006e3c2a8,0x0000000006e50000)
+

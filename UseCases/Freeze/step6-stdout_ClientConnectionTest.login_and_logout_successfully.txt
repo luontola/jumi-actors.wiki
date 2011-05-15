@@ -1,0 +1,32 @@
+﻿23:59:20.297 [main] INFO  net.orfjackal.dimdwarf.server.Main - Dimdwarf 0.1.0-SNAPSHOT starting up
+23:59:20.306 [main] INFO  net.orfjackal.dimdwarf.server.Main - Opening application directory C:\DEVEL\Common Test Runner for Java\Use Cases\projects\dimdwarf\end-to-end-tests\target\test-deploy\temp_2011-02-23-235919.067_2
+23:59:20.309 [main] INFO  net.orfjackal.dimdwarf.server.Main - Found application EchoApp
+23:59:20.310 [main] INFO  net.orfjackal.dimdwarf.server.Main - Loading application module net.orfjackal.dimdwarf.test.apps.echo.EchoApp
+23:59:20.312 [main] INFO  net.orfjackal.dimdwarf.server.Main - Modules configured
+23:59:20.693 [main] INFO  net.orfjackal.dimdwarf.server.Main - Modules loaded
+23:59:20.699 [Authenticator] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - START: net.orfjackal.dimdwarf.auth.AuthenticatorActor
+23:59:20.809 [Controller] INFO  n.o.d.modules.ControllerModule - Registering controller "Authenticator" of type net.orfjackal.dimdwarf.auth.AuthenticatorController
+23:59:20.811 [Network] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - START: net.orfjackal.dimdwarf.net.NetworkActor
+23:59:20.813 [Network] INFO  n.o.dimdwarf.net.NetworkActor - Begin listening on port 52993
+23:59:20.815 [Controller] INFO  n.o.d.modules.ControllerModule - Registering controller "Network" of type net.orfjackal.dimdwarf.net.NetworkController
+23:59:20.815 [Controller] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - START: net.orfjackal.dimdwarf.controller.ControllerHub
+23:59:20.819 [main] INFO  net.orfjackal.dimdwarf.server.Main - Server started
+23:59:20.835 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - CREATED
+23:59:20.835 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - OPENED
+23:59:20.837 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - RECEIVED: HeapBuffer[pos=0 lim=18 cap=2048: 00 10 10 05 00 04 75 73 65 72 00 06 73 65 63 72...]
+23:59:20.837 [NioProcessor-1] DEBUG o.a.m.f.codec.ProtocolCodecFilter - Processing a MESSAGE_RECEIVED for session 1
+23:59:20.847 [NioProcessor-1] DEBUG n.o.d.net.SimpleSgsProtocolIoHandler - RECEIVED: LoginRequest(user,secret)
+23:59:20.847 [Controller] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - PROCESS: LoginRequest(user,secret)
+23:59:20.850 [Authenticator] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - PROCESS: IsUserAuthenticated(PasswordCredentials(user,secret))
+23:59:20.850 [Controller] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - PROCESS: YesUserIsAuthenticated()
+23:59:20.851 [Network] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - PROCESS: LoginSuccess()
+23:59:20.855 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - SENT: HeapBuffer[pos=0 lim=5 cap=5: 00 03 11 00 00]
+23:59:20.856 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - SENT: HeapBuffer[pos=0 lim=0 cap=0: empty]
+23:59:20.857 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - RECEIVED: HeapBuffer[pos=0 lim=3 cap=2048: 00 01 40]
+23:59:20.857 [NioProcessor-1] DEBUG o.a.m.f.codec.ProtocolCodecFilter - Processing a MESSAGE_RECEIVED for session 1
+23:59:20.857 [NioProcessor-1] DEBUG n.o.d.net.SimpleSgsProtocolIoHandler - RECEIVED: LogoutRequest()
+23:59:20.857 [Controller] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - PROCESS: LogoutRequest()
+23:59:20.858 [Network] DEBUG n.o.dimdwarf.actors.ActorMessageLoop - PROCESS: LogoutSuccess()
+23:59:20.859 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - SENT: HeapBuffer[pos=0 lim=3 cap=3: 00 01 41]
+23:59:20.860 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - SENT: HeapBuffer[pos=0 lim=0 cap=0: empty]
+23:59:20.861 [NioProcessor-1] DEBUG n.o.dimdwarf.net.NetworkActor - CLOSED

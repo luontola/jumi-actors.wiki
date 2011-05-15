@@ -1,1 +1,9 @@
-Welcome to the jumi wiki!
+# Jumi Wiki
+
+## Documentation for Users
+
+(none yet)
+
+## Documentation for Developers
+
+* [[Use Cases]]

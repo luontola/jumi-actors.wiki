@@ -1,0 +1,18 @@
+# Jumi Actors User Guide
+
+Jumi Actors is somewhat different from other actor libraries:
+
+The main difference is that with Jumi Actors the thread where each actor runs is determined explicitly when the actor is created. This makes it possible for an actor to for example create callbacks as one-off actors (usually inner classes or another interface of the same class) to receive responses from other actors and share some mutable state between those callbacks and the surrounding actor.
+
+Another difference is that individual actors do not need to be stopped explicitly, but they will be garbage collected by the JVM after nobody holds an [ActorRef](http://jumi.fi/api/jumi-actors/fi/jumi/actors/ActorRef.html) to them. Instead, the [ActorThreads](http://jumi.fi/api/jumi-actors/fi/jumi/actors/ActorThread.html) must be explicitly stopped and that will stop *all* actors which were bound to the same thread.
+
+
+## Getting Started
+
+To get started with Jumi Actors, add to your project [a dependency to *jumi-actors*](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22fi.jumi%22) and read through [the examples](https://github.com/orfjackal/jumi/tree/master/jumi-actors/src/test/java/fi/jumi/actors/examples):
+
+- The comments in [HelloWorld](https://github.com/orfjackal/jumi/blob/master/jumi-actors/src/test/java/fi/jumi/actors/examples/HelloWorld.java) explain the basic concepts.
+
+- [Pi](https://github.com/orfjackal/jumi/blob/master/jumi-actors/src/test/java/fi/jumi/actors/examples/Pi.java) gives an example of a couple of communicating actors and the use of worker threads. This is based on the example in [Akka's Getting Started Tutorial](http://doc.akka.io/docs/akka/2.0.2/intro/getting-started-first-java.html) so that you can compare these two actor libraries.
+
+- [PiTest](https://github.com/orfjackal/jumi/blob/master/jumi-actors/src/test/java/fi/jumi/actors/examples/PiTest.java) shows how code using Jumi Actors can be unit tested without the container, and how integration/collaboration tests can be written easier using [SingleThreadedActors](http://jumi.fi/api/jumi-actors/fi/jumi/actors/SingleThreadedActors.html).

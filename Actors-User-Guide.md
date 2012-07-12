@@ -23,3 +23,10 @@ To get started with Jumi Actors, add to your project [a dependency to *jumi-acto
 Most people might prefer using the reflection based [DynamicEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/dynamic/DynamicEventizerProvider.html) which supports all actor interfaces. But it's also possible to use the *jumi-actors-maven-plugin* to generate the eventizers at compile time and thus avoid reflection. The generated eventizers can be passed to the actors container by using [ComposedEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/ComposedEventizerProvider.html).
 
 To learn how to use that Maven plugin, see [jumi-core's POM](https://github.com/orfjackal/jumi/blob/master/jumi-core/pom.xml) and [jumi-daemon's Main](https://github.com/orfjackal/jumi/blob/master/jumi-daemon/src/main/java/fi/jumi/daemon/Main.java).
+
+
+## Checking Thread-Safety
+
+Jumi has a [Java Agent](http://docs.oracle.com/javase/6/docs/api/java/lang/instrument/package-summary.html) which can be used to check at runtime that the instances of all classes annotated with [@NotThreadSafe](http://code.google.com/p/jsr-305/source/browse/trunk/ri/src/main/java/javax/annotation/concurrent/NotThreadSafe.java) are only accessed from one thread. If such an object is called from two different threads (during its lifetime), an exception will be thrown. This is a stronger guarantee than not being accessed from two threads concurrently, but works well with Jumi Actors' threading model.
+
+The *thread-safety-agent* can be used with the `-javaagent` JVM option. For an example see [end-to-end-tests' POM](https://github.com/orfjackal/jumi/blob/master/end-to-end-tests/pom.xml).

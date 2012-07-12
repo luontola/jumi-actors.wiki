@@ -17,6 +17,8 @@ To get started with Jumi Actors, add to your project [a dependency to *jumi-acto
 
 - [PiTest](https://github.com/orfjackal/jumi/blob/master/jumi-actors/src/test/java/fi/jumi/actors/examples/PiTest.java) shows how code using Jumi Actors can be unit tested without the container, and how integration/collaboration tests can be written easier using [SingleThreadedActors](http://jumi.fi/api/jumi-actors/fi/jumi/actors/SingleThreadedActors.html).
 
+You may also [browse the Javadocs](http://jumi.fi/api/jumi-actors/).
+
 
 ## Using Code Generator Instead of Reflection
 

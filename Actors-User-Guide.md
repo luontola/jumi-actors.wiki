@@ -16,3 +16,10 @@ To get started with Jumi Actors, add to your project [a dependency to *jumi-acto
 - [Pi](https://github.com/orfjackal/jumi/blob/master/jumi-actors/src/test/java/fi/jumi/actors/examples/Pi.java) gives an example of a couple of communicating actors and the use of worker threads. This is based on the example in [Akka's Getting Started Tutorial](http://doc.akka.io/docs/akka/2.0.2/intro/getting-started-first-java.html) so that you can compare these two actor libraries.
 
 - [PiTest](https://github.com/orfjackal/jumi/blob/master/jumi-actors/src/test/java/fi/jumi/actors/examples/PiTest.java) shows how code using Jumi Actors can be unit tested without the container, and how integration/collaboration tests can be written easier using [SingleThreadedActors](http://jumi.fi/api/jumi-actors/fi/jumi/actors/SingleThreadedActors.html).
+
+
+## Using Code Generator Instead of Reflection
+
+Most people might prefer using the reflection based [DynamicEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/dynamic/DynamicEventizerProvider.html) which supports all actor interfaces. But it's also possible to use the *jumi-actors-maven-plugin* to generate the eventizers at compile time and thus avoid reflection. The generated eventizers can be passed to the actors container by using [ComposedEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/ComposedEventizerProvider.html).
+
+To learn how to use that Maven plugin, see [jumi-core's POM](https://github.com/orfjackal/jumi/blob/master/jumi-core/pom.xml) and [jumi-daemon's Main](https://github.com/orfjackal/jumi/blob/master/jumi-daemon/src/main/java/fi/jumi/daemon/Main.java).

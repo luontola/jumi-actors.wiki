@@ -4,7 +4,7 @@
 
 ### Jumi Test Runner
 
-* [Announcement Video](http://www.youtube.com/watch?v=Ggi6yutRZ9Y) explaining motivation for Jumi
+* [Announcement Video](http://www.youtube.com/watch?v=Ggi6yutRZ9Y) explaining the motivation for Jumi
 * [Jumi API Javadocs](http://jumi.fi/api/jumi-api/) for testing framework developers
 
 ### Jumi Actors

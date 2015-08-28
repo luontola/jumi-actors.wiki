@@ -34,4 +34,4 @@ Jumi has a [Java Agent](http://docs.oracle.com/javase/6/docs/api/java/lang/instr
 The [*thread-safety-agent*][maven-central] can be used with the `-javaagent` JVM option. For an example see Jumi's [end-to-end-tests/pom.xml](https://github.com/orfjackal/jumi/blob/master/end-to-end-tests/pom.xml).
 
 
-[maven-central]: http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22fi.jumi%22
+[maven-central]: http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22fi.jumi.actors%22

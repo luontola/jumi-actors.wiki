@@ -22,7 +22,13 @@ You may also [browse the Javadocs](http://jumi.fi/api/jumi-actors/).
 
 ## Using Code Generator Instead of Reflection
 
-Most people might prefer using the reflection based [DynamicEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/dynamic/DynamicEventizerProvider.html) which supports all actor interfaces. But it's also possible to use the [*jumi-actors-maven-plugin*][maven-central] to generate the eventizers at compile time and thus avoid reflection. The generated eventizers can be passed to the actors container by using [ComposedEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/ComposedEventizerProvider.html).
+Most people might prefer using the reflection based [DynamicEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/dynamic/DynamicEventizerProvider.html) which supports all actor interfaces. But it's also possible to use the [*jumi-actors-generator*][maven-central] to generate the eventizers at compile time and thus avoid reflection.
+
+Add *jumi-actors-generator* as a dependency (in Maven's *provided* scope), add the [@GenerateEventizer](https://github.com/orfjackal/jumi-actors/blob/master/jumi-actors-generator/src/main/java/fi/jumi/actors/generator/GenerateEventizer.java) annotation on the event interface, and the Java compiler will automatically generate the eventizers when the interface is compiled. The generated eventizers can be passed to the actors container by using [ComposedEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/ComposedEventizerProvider.html).
+
+### Maven Plugin (Deprecated)
+
+It's also possible to use the [*jumi-actors-maven-plugin*][maven-central] to generate the eventizers at compile time and thus avoid reflection. The generated eventizers can be passed to the actors container by using [ComposedEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/ComposedEventizerProvider.html).
 
 To learn how to use that Maven plugin, see [jumi-core/pom.xml](https://github.com/orfjackal/jumi/blob/master/jumi-core/pom.xml) and [jumi-daemon's Main](https://github.com/orfjackal/jumi/blob/master/jumi-daemon/src/main/java/fi/jumi/daemon/Main.java).
 

@@ -30,7 +30,7 @@ Add *jumi-actors-generator* as a dependency (in Maven's *provided* scope), add t
 
 It's also possible to use the [*jumi-actors-maven-plugin*][maven-central] to generate the eventizers at compile time and thus avoid reflection. The generated eventizers can be passed to the actors container by using [ComposedEventizerProvider](http://jumi.fi/api/jumi-actors/fi/jumi/actors/eventizers/ComposedEventizerProvider.html).
 
-To learn how to use that Maven plugin, see [jumi-core/pom.xml](https://github.com/orfjackal/jumi/blob/52ad07784aca4b0b357fc1255ba9e7f691c608fb/jumi-core/pom.xml) and [jumi-daemon's Main](https://github.com/orfjackal/jumi/blob/52ad07784aca4b0b357fc1255ba9e7f691c608fb/jumi-daemon/src/main/java/fi/jumi/daemon/Main.java#L69).
+To learn how to use that Maven plugin, see [jumi-core/pom.xml](https://github.com/orfjackal/jumi/blob/52ad07784aca4b0b357fc1255ba9e7f691c608fb/jumi-core/pom.xml#L87) and [jumi-daemon's Main](https://github.com/orfjackal/jumi/blob/52ad07784aca4b0b357fc1255ba9e7f691c608fb/jumi-daemon/src/main/java/fi/jumi/daemon/Main.java#L69).
 
 
 ## Checking Thread-Safety
